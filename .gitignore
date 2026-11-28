@@ -1,0 +1,13 @@
+baseline
+stages34
+stage5
+stage6_kD
+stage6
+stage7
+figures
+figures34
+figures5
+figures67
+paper_figures
+*.o
+.DS_Store
